@@ -8,6 +8,7 @@ export type ActiveView =
   | 'cableplex'
   | 'plex'
   | 'icons'
+  | 'health'
   | 'settings'
 export type ActiveChannelTab = 'content' | 'blocks' | 'tunarr'
 export type TierFilter = 'All' | 'Galaxy Main' | 'Classics' | 'Galaxy Premium'

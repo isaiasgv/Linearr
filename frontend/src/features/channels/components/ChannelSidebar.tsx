@@ -415,6 +415,19 @@ export function ChannelSidebar() {
             ) : undefined
           }
         />
+
+        <NavButton
+          collapsed={collapsed}
+          active={activeView === 'health'}
+          accent="bg-teal-900/40 border border-teal-700 text-teal-300"
+          onClick={() => setActiveView('health')}
+          label="Network Health"
+          icon={
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2}>
+              <path d="M3 12h4l2.5-7 5 14L17 12h4" />
+            </svg>
+          }
+        />
       </div>
 
       {/* Add channel button */}

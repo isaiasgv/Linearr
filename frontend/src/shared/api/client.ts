@@ -7,6 +7,8 @@ function isAiPath(path: string): boolean {
     path === '/api/channels/ai-suggest' ||
     path === '/api/blocks/ai-generate-day' ||
     path === '/api/ai-test' ||
+    // Network health reads every Tunarr lineup and waits on Plex's guide reload.
+    path.startsWith('/api/network-health/') ||
     /^\/api\/channels\/\d+\/ai-content-suggestions/.test(path)
   )
 }

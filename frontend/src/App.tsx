@@ -126,6 +126,11 @@ const CablePlexView = lazy(() =>
 const PlexView = lazy(() =>
   import('@/features/plex/components/PlexView').then((m) => ({ default: m.PlexView })),
 )
+const HealthView = lazy(() =>
+  import('@/features/health/components/HealthView').then((m) => ({
+    default: m.HealthView,
+  })),
+)
 const IconLibraryView = lazy(() =>
   import('@/features/icons/components/IconLibraryView').then((m) => ({
     default: m.IconLibraryView,
@@ -182,6 +187,7 @@ export default function App() {
         {activeView === 'cableplex' && <CablePlexView />}
         {activeView === 'plex' && <PlexView />}
         {activeView === 'icons' && <IconLibraryView />}
+        {activeView === 'health' && <HealthView />}
         {activeView === 'settings' && <SettingsView />}
 
         {/* Modals — lazy-loaded, only fetched when first opened */}

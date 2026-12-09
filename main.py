@@ -9160,14 +9160,23 @@ async def restore_db(request: Request):
     _log_app("backup", f"Database restored from upload ({len(body)} bytes)", "warn")
     return {"ok": True, "size": len(body)}
 
+# ── Network health ────────────────────────────────────────────────────────────
+# Plex Live TV sync, cross-channel overlap and lineup health. Lives in its own
+# module (`network_health`) and reads this module's helpers off the object it
+# is handed, the same no-import-cycle arrangement as `linearr_mcp`.
+
+import sys
+
+import network_health
+
+network_health.register(app, sys.modules[__name__])
+
 # ── MCP server ────────────────────────────────────────────────────────────────
 # Streamable-HTTP Model Context Protocol endpoint at /mcp. Lets AI assistants
 # (Claude Code, Claude Desktop, any MCP client) drive Linearr. Tools live in the
 # `linearr_mcp` package, one module per toolset; they call the route handlers in
 # this module directly — no HTTP-to-self loop. Auth: bearer token (settings key
 # `mcp_token`), enforced in auth_middleware.
-
-import sys
 
 from mcp.server.streamable_http_manager import StreamableHTTPSessionManager
 from mcp.server.transport_security import TransportSecuritySettings
