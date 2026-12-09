@@ -46,6 +46,7 @@ Build, manage, and push programming schedules for your personal TV network — c
 | **MCP** | MCP Server | Drive the whole app from Claude or any MCP client via `/mcp` — 129 tools across 10 toolsets, plus 4 resources. See [docs/MCP.md](docs/MCP.md) |
 | **Tunarr** | Tunarr Integration | Link channels, sync collections, push schedules in one click |
 | **24/7** | 24/7 Channel Builder | Analyze your library and generate standalone loop channels |
+| **Health** | Network Health | Check and fix the Plex Live TV channel map (with a never-map list), see which shows air on several channels, and spot or rebuild broken lineups |
 | **Backup** | Backup & Restore | One-click database download/upload from the Settings UI |
 | **PWA** | Installable App | Mobile-first responsive layout, installable as a PWA |
 | **Logs** | Unified Logging | App + AI operation logs with level filtering in Settings |

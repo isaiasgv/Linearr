@@ -102,6 +102,9 @@ frontend/src/
     ├── icons/                  # Icon library, layer editor, and the icon generator
     ├── settings/               # Plex URL/token, AI keys, OAuth PIN flow, icon defaults
     ├── watermark/              # Per-channel Tunarr watermark config + live preview
+    ├── health/                 # Network Health: Plex sync, overlap report, lineup
+    │                           #   health + rebuild (backend: `network_health.py`,
+    │                           #   routes under /api/network-health/*)
     ├── cable-plex/             # Cable+Plex combined view + add-content picker/tray
     └── generic-blocks/         # Reusable blocks view (no channel context)
 ```
